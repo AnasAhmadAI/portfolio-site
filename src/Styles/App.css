@@ -1,8 +1,8 @@
 /**
  * File: App.css
- * Student Name: [Your Name]
- * Student ID: [Your ID]
- * Date: [Current Date]
+ * Student Name: Anas Ahmad
+ * Student ID: 301443005
+ * Date: 9/23/2025
  * Main stylesheet for portfolio site
  */
 
@@ -17,6 +17,7 @@ body {
   font-family: 'Arial', sans-serif;
   line-height: 1.6;
   color: #333;
+  background-color: #ffffff;
 }
 
 .App {
@@ -27,7 +28,7 @@ body {
 
 .main-content {
   flex: 1;
-  padding-top: 80px; /* Account for fixed header */
+  padding-top: 140px; /* Space for header + navigation */
 }
 
 /* Header Styles */
@@ -36,17 +37,18 @@ body {
   top: 0;
   width: 100%;
   background: #fff;
-  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
   z-index: 1000;
+  padding: 1rem 0;
 }
 
 .header-content {
   display: flex;
-  justify-content: space-between;
+  justify-content: center;
   align-items: center;
   max-width: 1200px;
   margin: 0 auto;
-  padding: 1rem 2rem;
+  padding: 0 2rem;
 }
 
 /* Logo Styles */
@@ -54,6 +56,8 @@ body {
   display: flex;
   align-items: center;
   gap: 1rem;
+  text-decoration: none;
+  color: inherit;
 }
 
 .logo-shape {
@@ -66,13 +70,49 @@ body {
   justify-content: center;
   color: white;
   font-weight: bold;
-  font-size: 1.2rem;
+  font-size: 1.3rem;
 }
 
 .logo-text {
-  font-size: 1.5rem;
+  font-size: 1.8rem;
   font-weight: bold;
   color: #333;
+}
+
+/* Navigation Styles */
+.navigation {
+  position: fixed;
+  top: 80px; /* Below header */
+  width: 100%;
+  background: #f8f9fa;
+  padding: 1rem 0;
+  border-bottom: 1px solid #e9ecef;
+  z-index: 999;
+}
+
+.nav-list {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  justify-content: center;
+}
+
+.nav-list a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+.nav-list a:hover,
+.nav-list a.active {
+  background: #007bff;
+  color: white;
 }
 
 /* Page Styles */
@@ -85,20 +125,21 @@ body {
 /* Home Page Styles */
 .hero-section {
   text-align: center;
-  padding: 4rem 0;
+  padding: 2rem 0;
 }
 
 .hero-section h1 {
-  font-size: 3rem;
+  font-size: 2.5rem;
   margin-bottom: 1rem;
   color: #333;
 }
 
 .mission-statement {
-  font-size: 1.2rem;
+  font-size: 1.1rem;
   max-width: 600px;
   margin: 0 auto 2rem;
   color: #666;
+  line-height: 1.6;
 }
 
 .cta-buttons {
@@ -117,6 +158,7 @@ body {
   font-size: 1rem;
   cursor: pointer;
   transition: all 0.3s ease;
+  display: inline-block;
 }
 
 .btn-primary {
@@ -137,33 +179,50 @@ body {
   background: #545b62;
 }
 
-/* About Page Styles */
+/* About Page Styles - UPDATED */
 .about-content {
   max-width: 800px;
   margin: 0 auto;
+  text-align: center;
+}
+
+.about-header {
+  margin-bottom: 2rem;
 }
 
 .profile-section {
-  display: grid;
-  grid-template-columns: 300px 1fr;
-  gap: 3rem;
-  align-items: start;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
 }
 
 .profile-image {
-  width: 100%;
-  border-radius: 10px;
-  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  width: 250px;
+  height: 250px;
+  border-radius: 15px;
+  object-fit: contain;
+  border: 4px solid #007bff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  background-color: #f8f9fa;
+  padding: 10px;
+}
+
+.profile-info {
+  max-width: 600px;
 }
 
 .profile-info h2 {
   margin-bottom: 1rem;
   color: #333;
+  font-size: 2rem;
 }
 
 .profile-bio {
-  margin-bottom: 1rem;
+  margin-bottom: 1.5rem;
   line-height: 1.8;
+  font-size: 1.1rem;
+  text-align: left;
 }
 
 /* Projects Page Styles */
@@ -300,22 +359,21 @@ body {
 
 /* Responsive Design */
 @media (max-width: 768px) {
+  .main-content {
+    padding-top: 160px;
+  }
+  
   .header-content {
+    padding: 0 1rem;
+  }
+  
+  .logo-text {
+    font-size: 1.4rem;
+  }
+  
+  .nav-list {
     flex-direction: column;
-    gap: 1rem;
-  }
-  
-  .profile-section {
-    grid-template-columns: 1fr;
-    text-align: center;
-  }
-  
-  .contact-content {
-    grid-template-columns: 1fr;
-  }
-  
-  .form-row {
-    grid-template-columns: 1fr;
+    gap: 0.5rem;
   }
   
   .hero-section h1 {
@@ -325,5 +383,27 @@ body {
   .cta-buttons {
     flex-direction: column;
     align-items: center;
+  }
+  
+  .profile-image {
+    width: 200px;
+    height: 200px;
+  }
+  
+  .profile-info h2 {
+    font-size: 1.6rem;
+  }
+  
+  .profile-bio {
+    font-size: 1rem;
+    text-align: center;
+  }
+  
+  .contact-content {
+    grid-template-columns: 1fr;
+  }
+  
+  .form-row {
+    grid-template-columns: 1fr;
   }
 }

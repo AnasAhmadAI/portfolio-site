@@ -1,8 +1,8 @@
 /**
- * File: Footer.js
- * Student Name: [Your Name]
- * Student ID: [Your ID]
- * Date: [Current Date]
+ * File: Footer.jsx
+ * Student Name: Anas Ahmad
+ * Student ID: 301443005
+ * Date: 9/23/2025
  * Footer component
  */
 
@@ -15,7 +15,7 @@ const Footer = () => {
   return (
     <footer className="footer">
       <div className="footer-content">
-        <p>&copy; {currentYear} Your Name. All rights reserved.</p>
+        <p>Copyright {currentYear} Anas Ahmad. All rights reserved.</p>
         <p>COMP229 Web Application Development - Portfolio Assignment</p>
       </div>
     </footer>

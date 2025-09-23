@@ -1,16 +1,19 @@
 // File: src/Layout.jsx
-import { Outlet, Link } from "react-router-dom";
+import { Outlet } from "react-router-dom";
+import Header from "./components/Header.jsx";
+import Navigation from "./components/Navigation.jsx";
+import Footer from "./components/Footer.jsx";
+import "./styles/App.css";
 
 export default function Layout() {
   return (
-    <>
-      <nav style={{ padding: 12, borderBottom: "1px solid #eee" }}>
-        <Link to="/" style={{ marginRight: 12 }}>Home</Link>
-        <Link to="/about">About</Link>
-      </nav>
-      <div style={{ padding: 12 }}>
+    <div className="App">
+      <Header />
+      <Navigation />
+      <main className="main-content">
         <Outlet />
-      </div>
-    </>
+      </main>
+      <Footer />
+    </div>
   );
 }

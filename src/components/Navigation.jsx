@@ -1,22 +1,17 @@
 /**
- * File: Navigation.js
- * Student Name: [Your Name]
- * Student ID: [Your ID]
- * Date: [Current Date]
- * Navigation component with responsive menu
+ * File: Navigation.jsx
+ * Student Name: Anas Ahmad
+ * Student ID: 301443005
+ * Date: 9/23/2025
+ * Navigation component
  */
 
-import React, { useState } from 'react';
+import React from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import '../styles/components.css';
 
 const Navigation = () => {
-  const [isMenuOpen, setIsMenuOpen] = useState(false);
   const location = useLocation();
-
-  const toggleMenu = () => {
-    setIsMenuOpen(!isMenuOpen);
-  };
 
   const navItems = [
     { path: '/', label: 'Home' },
@@ -28,16 +23,12 @@ const Navigation = () => {
 
   return (
     <nav className="navigation">
-      <button className="menu-toggle" onClick={toggleMenu}>
-        ☰
-      </button>
-      <ul className={`nav-list ${isMenuOpen ? 'nav-list-open' : ''}`}>
+      <ul className="nav-list">
         {navItems.map((item) => (
           <li key={item.path}>
             <Link 
               to={item.path} 
               className={location.pathname === item.path ? 'active' : ''}
-              onClick={() => setIsMenuOpen(false)}
             >
               {item.label}
             </Link>

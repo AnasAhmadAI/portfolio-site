@@ -1,8 +1,8 @@
 /**
- * File: Services.js
- * Student Name: [Your Name]
- * Student ID: [Your ID]
- * Date: [Current Date]
+ * File: Services.jsx
+ * Student Name: Anas Ahmad
+ * Student ID: 301443005
+ * Date: 9/23/2025
  * Services page listing offered services
  */
 

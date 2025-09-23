@@ -1,8 +1,8 @@
 /**
- * File: Contact.js
- * Student Name: [Your Name]
- * Student ID: [Your ID]
- * Date: [Current Date]
+ * File: Contact.jsx
+ * Student Name: Anas Ahmad
+ * Student ID: 301443005
+ * Date: 9/23/2025
  * Contact page with contact information and contact form
  */
 
@@ -29,10 +29,10 @@ const Contact = () => {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    // In a real application, you would send this data to a server
+    
     console.log('Form submitted:', formData);
     
-    // Redirect to home page after form submission
+    
     alert('Thank you for your message! I will get back to you soon.');
     navigate('/');
   };
@@ -43,11 +43,11 @@ const Contact = () => {
         <div className="contact-info">
           <h2>Contact Information</h2>
           <div className="contact-details">
-            <p><strong>Email:</strong> your.email@example.com</p>
-            <p><strong>Phone:</strong> (123) 456-7890</p>
-            <p><strong>Location:</strong> City, Country</p>
+            <p><strong>Email:</strong> aahma102@my.centennialcollege.ca</p>
+            <p><strong>Phone:</strong> (613) 4084480</p>
+            <p><strong>Location:</strong> Ottawa, Canada</p>
             <p><strong>LinkedIn:</strong> linkedin.com/in/yourprofile</p>
-            <p><strong>GitHub:</strong> github.com/yourusername</p>
+            <p><strong>GitHub:</strong> github.com/AnasAhmadAI</p>
           </div>
         </div>
 

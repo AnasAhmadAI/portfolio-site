@@ -1,11 +1,4 @@
-/**
- * File: Home.js
- * Student Name: [Your Name]
- * Student ID: [Your ID]
- * Date: [Current Date]
- * Home page component with welcome message and mission statement
- */
-
+// File: src/pages/Home.jsx
 import React from 'react';
 import { Link } from 'react-router-dom';
 import '../styles/App.css';

@@ -5,6 +5,9 @@ import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import Layout from "./Layout.jsx";
 import Home from "./pages/Home.jsx";
 import About from "./pages/About.jsx";
+import Projects from "./pages/Projects.jsx";
+import Services from "./pages/Services.jsx";
+import Contact from "./pages/Contact.jsx";
 import "./index.css";
 
 const router = createBrowserRouter([
@@ -13,6 +16,9 @@ const router = createBrowserRouter([
     children: [
       { path: "/", element: <Home /> },
       { path: "/about", element: <About /> },
+      { path: "/projects", element: <Projects /> },
+      { path: "/services", element: <Services /> },
+      { path: "/contact", element: <Contact /> },
     ],
   },
 ]);
