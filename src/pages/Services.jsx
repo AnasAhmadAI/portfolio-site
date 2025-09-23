@@ -7,7 +7,7 @@
  */
 
 import React from 'react';
-import '../Styles/App.css';
+import "/src/styles/App.css";
 
 const Services = () => {
   const services = [

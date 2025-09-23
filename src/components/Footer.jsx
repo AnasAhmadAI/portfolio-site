@@ -7,7 +7,7 @@
  */
 
 import React from 'react';
-import '../styles/components.css';
+import "/src/styles/components.css";
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();

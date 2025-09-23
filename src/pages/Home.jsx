@@ -1,7 +1,7 @@
 // File: src/pages/Home.jsx
 import React from 'react';
 import { Link } from 'react-router-dom';
-import '../Styles/App.css';
+import "/src/styles/App.css";
 
 const Home = () => {
   return (

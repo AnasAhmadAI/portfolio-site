@@ -8,7 +8,7 @@
 
 import React from 'react';
 import { Link } from 'react-router-dom';
-import '../styles/components.css';
+import "/src/styles/components.css";
 
 const Header = () => {
   return (
