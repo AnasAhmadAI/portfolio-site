@@ -7,7 +7,7 @@
  */
 
 import React from 'react';
-import '../styles/App.css';
+import '../Styles/App.css';
 
 const Projects = () => {
   const projects = [
