@@ -3,12 +3,12 @@
  * Student Name: Anas Ahmad
  * Student ID: 301443005
  * Date: 9/23/2025
- * Header component with logo
+ * Header component with logo - COMP229 Assignment
  */
 
 import React from 'react';
 import { Link } from 'react-router-dom';
-import "/src/styles/components.css";
+import "../styles/App.css";
 
 const Header = () => {
   return (

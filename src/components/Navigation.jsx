@@ -3,12 +3,12 @@
  * Student Name: Anas Ahmad
  * Student ID: 301443005
  * Date: 9/23/2025
- * Navigation component
+ * Navigation component - COMP229 Assignment
  */
 
 import React from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import "/src/styles/components.css";
+import "../styles/App.css";
 
 const Navigation = () => {
   const location = useLocation();
@@ -23,18 +23,20 @@ const Navigation = () => {
 
   return (
     <nav className="navigation">
-      <ul className="nav-list">
-        {navItems.map((item) => (
-          <li key={item.path}>
-            <Link 
-              to={item.path} 
-              className={location.pathname === item.path ? 'active' : ''}
-            >
-              {item.label}
-            </Link>
-          </li>
-        ))}
-      </ul>
+      <div className="nav-table">
+        <div className="nav-row">
+          {navItems.map((item) => (
+            <div key={item.path} className="nav-cell">
+              <Link 
+                to={item.path} 
+                className={`nav-link ${location.pathname === item.path ? 'active' : ''}`}
+              >
+                {item.label}
+              </Link>
+            </div>
+          ))}
+        </div>
+      </div>
     </nav>
   );
 };

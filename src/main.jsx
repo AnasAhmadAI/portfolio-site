@@ -1,4 +1,11 @@
-// File: src/main.jsx
+/**
+ * File: main.jsx
+ * Student Name: Anas Ahmad
+ * Student ID: 301443005
+ * Date: 9/23/2025
+ * Main application entry point - COMP229 Assignment
+ */
+
 import React from "react";
 import ReactDOM from "react-dom/client";
 import { createBrowserRouter, RouterProvider } from "react-router-dom";

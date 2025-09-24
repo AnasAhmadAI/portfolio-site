@@ -6,111 +6,12 @@
  * Component-specific styles
  */
 
-/* Header Styles */
-.header {
-  position: fixed;
-  top: 0;
-  width: 100%;
-  background: #fff;
-  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-  z-index: 1000;
-}
-
-.header-content {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 1rem 2rem;
-}
-
-/* Logo Styles */
-.logo {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-  text-decoration: none;
-  color: inherit;
-}
-
-.logo-shape {
-  width: 50px;
-  height: 50px;
-  background: #007bff;
-  border-radius: 8px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: white;
-  font-weight: bold;
-  font-size: 1.3rem;
-}
-
-.logo-text {
-  font-size: 1.4rem;
-  font-weight: bold;
-  color: #333;
-}
-
-/* Navigation Styles */
-.navigation {
-  background: #f8f9fa;
-  padding: 1rem 0;
-  border-bottom: 1px solid #e9ecef;
-}
+/* Component styles are now mainly in App.css */
+/* This file can be used for additional component-specific styles */
 
 .nav-list {
-  display: flex;
-  list-style: none;
-  gap: 2rem;
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 0 2rem;
-  justify-content: center;
+  /* Keeping for compatibility */
+  display: none;
 }
 
-.nav-list a {
-  text-decoration: none;
-  color: #333;
-  font-weight: 500;
-  padding: 0.5rem 1rem;
-  border-radius: 5px;
-  transition: all 0.3s ease;
-}
-
-.nav-list a:hover,
-.nav-list a.active {
-  background: #007bff;
-  color: white;
-}
-
-/* Footer Styles */
-.footer {
-  background: #333;
-  color: white;
-  text-align: center;
-  padding: 2rem;
-  margin-top: auto;
-}
-
-.footer-content p {
-  margin: 0.5rem 0;
-}
-
-/* Responsive Design */
-@media (max-width: 768px) {
-  .header-content {
-    padding: 1rem;
-  }
-  
-  .nav-list {
-    flex-direction: column;
-    gap: 1rem;
-    text-align: center;
-  }
-  
-  .logo-text {
-    font-size: 1.2rem;
-  }
-}
+/* Additional component overrides can go here */

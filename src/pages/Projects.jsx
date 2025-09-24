@@ -3,11 +3,11 @@
  * Student Name: Anas Ahmad
  * Student ID: 301443005
  * Date: 9/23/2025
- * Projects page showcasing portfolio projects
+ * Projects page showcasing portfolio projects - COMP229 Assignment
  */
 
 import React from 'react';
-import "/src/styles/App.css";
+import "../styles/App.css";
 
 const Projects = () => {
   const projects = [

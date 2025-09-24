@@ -3,11 +3,11 @@
  * Student Name: Anas Ahmad
  * Student ID: 301443005
  * Date: 9/23/2025
- * About page with personal information and resume download
+ * About page with personal information and resume download - COMP229 Assignment
  */
 
 import React from 'react';
-import "/src/styles/App.css";
+import "../styles/App.css";
 
 const About = () => {
   const profileImage = '/images/profile.jpg';
@@ -29,6 +29,7 @@ const About = () => {
           />
           <div className="profile-info">
             <h2>Anas Ahmad</h2>
+            <p className="legal-name"><strong>Legal Name:</strong> Anas Ahmad</p>
             <p className="profile-bio">
               I am a dedicated web development student with a passion for creating 
               innovative digital solutions. Currently pursuing my studies in Web 

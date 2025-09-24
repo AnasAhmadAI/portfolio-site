@@ -3,11 +3,11 @@
  * Student Name: Anas Ahmad
  * Student ID: 301443005
  * Date: 9/23/2025
- * Footer component
+ * Footer component - COMP229 Assignment
  */
 
 import React from 'react';
-import "/src/styles/components.css";
+import "../styles/App.css";
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
