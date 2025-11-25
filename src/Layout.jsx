@@ -10,7 +10,7 @@ import { Outlet } from "react-router-dom";
 import Header from "./components/Header.jsx";
 import Navigation from "./components/Navigation.jsx";
 import Footer from "./components/Footer.jsx";
-import "./styles/App.css";
+//import "./styles/App.css";
 
 export default function Layout() {
   return (
