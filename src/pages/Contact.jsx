@@ -8,7 +8,7 @@
 
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import "../styles/App.css";
+//import "../styles/App.css";
 
 const Contact = () => {
   const navigate = useNavigate();

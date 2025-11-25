@@ -8,7 +8,7 @@
 
 import React from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import "../styles/App.css";
+//import "../styles/App.css";
 
 const Navigation = () => {
   const location = useLocation();
