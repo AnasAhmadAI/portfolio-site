@@ -15,7 +15,11 @@ import About from "./pages/About.jsx";
 import Projects from "./pages/Projects.jsx";
 import Services from "./pages/Services.jsx";
 import Contact from "./pages/Contact.jsx";
-import "./index.css";
+
+// Import ALL global styles from here
+import "./styles/App.css";
+import "./styles/index.css";   // if this file exists
+import "./styles/components.css"; // if this file exists
 
 const router = createBrowserRouter([
   {
